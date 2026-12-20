@@ -1,0 +1,22 @@
+# Private credentials - never commit these
+src/secrets.h
+secrets.h
+.env
+.env.*
+
+# Arduino / build outputs
+build/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.tmp
+*.bak
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
